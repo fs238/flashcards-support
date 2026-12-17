@@ -1,6 +1,6 @@
-# FlashCards のサポートページ
+# Osarai のサポートページ
 
-iOS アプリ **FlashCards**(間隔反復フラッシュカードアプリ)の、App Store 申請に要る
+iOS アプリ **Osarai**(間隔反復フラッシュカードアプリ。Xcode プロジェクト名は FlashCards)の、App Store 申請に要る
 2 ページを GitHub Pages で公開しているだけのリポジトリです。アプリのソースは含みません。
 
 | ファイル | 公開 URL | App Store Connect の欄 |
