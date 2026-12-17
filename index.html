@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FlashCards サポート</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0 auto; padding: 2.5rem 1.25rem 5rem; max-width: 42rem;
+    font: 16px/1.85 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    color: #3A2E24; background: #FBF6EC;
+  }
+  h1 { font-size: 1.6rem; margin: 0 0 .35rem; letter-spacing: .01em; }
+  .lede { color: #8A7A6A; margin: 0 0 2.5rem; }
+  h2 {
+    font-size: 1.15rem; margin: 2.75rem 0 1rem;
+    padding-bottom: .5rem; border-bottom: 1px solid #F0E7D8;
+  }
+  h3 { font-size: 1rem; margin: 1.75rem 0 .4rem; }
+  p, ul, ol { margin: 0 0 1rem; }
+  ul, ol { padding-left: 1.3rem; }
+  li { margin-bottom: .35rem; }
+  code {
+    font: .9em ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: #F0E7D8; padding: .12em .4em; border-radius: 4px;
+  }
+  pre {
+    background: #F0E7D8; padding: .9rem 1rem; border-radius: 10px;
+    overflow-x: auto; margin: 0 0 1rem;
+  }
+  pre code { background: none; padding: 0; }
+  a { color: #C06206; }
+  .box {
+    background: #FFFFFF; border: 1px solid #F0E7D8; border-radius: 14px;
+    padding: 1.1rem 1.25rem; margin: 0 0 1rem;
+  }
+  .box p:last-child { margin-bottom: 0; }
+  table { border-collapse: collapse; width: 100%; margin: 0 0 1rem; font-size: .95rem; }
+  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid #F0E7D8; }
+  th { color: #8A7A6A; font-weight: 600; }
+  footer {
+    margin-top: 4rem; padding-top: 1.25rem; border-top: 1px solid #F0E7D8;
+    color: #8A7A6A; font-size: .9rem;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #EFE7DB; background: #1C1813; }
+    .lede, footer, th { color: #A49583; }
+    h2, footer, th, td, .box { border-color: #322A22; }
+    code, pre { background: #262019; }
+    .box { background: #231E18; }
+    a { color: #E08A2E; }
+  }
+</style>
+</head>
+<body>
+
+<h1>FlashCards サポート</h1>
+<p class="lede">間隔反復で覚えるためのフラッシュカードアプリです。</p>
+
+<h2>お問い合わせ</h2>
+<div class="box">
+  <p>不具合のご報告、ご要望、使い方のご質問は、こちらまでお送りください。</p>
+  <p><strong><a href="mailto:fs23fs23fs23@gmail.com">fs23fs23fs23@gmail.com</a></strong></p>
+  <p>不具合のご報告では、次を書き添えていただけると調べやすくなります。</p>
+  <ul>
+    <li>お使いの機種と iOS のバージョン（設定 → 一般 → 情報）</li>
+    <li>アプリのバージョン</li>
+    <li>どの画面で、何をしたときに起きたか</li>
+  </ul>
+</div>
+
+<h2>はじめに</h2>
+
+<h3>カードを作る</h3>
+<p>デッキタブの右上の <code>+</code> からデッキを作り、デッキを開いて「カードを追加」します。表と裏を入れるだけです。</p>
+<p>「逆方向のカードも作る」を選ぶと、1 件の内容から <strong>認識</strong>（表 → 裏）と <strong>想起</strong>（裏 → 表）の 2 枚ができます。</p>
+
+<h3>学習する</h3>
+<p>学習タブの「学習を始める」、またはデッキ一覧の下にある「全部学習」から始まります。</p>
+<p>カードの表が出たら、答えを思い出してから「答えを表示」。出てきた 4 つのボタンで、どれくらい思い出せたかを選びます。</p>
+<table>
+  <tr><th>ボタン</th><th>意味</th></tr>
+  <tr><td>Again</td><td>思い出せなかった。短い間隔で出し直します</td></tr>
+  <tr><td>Hard</td><td>思い出せたが苦しかった</td></tr>
+  <tr><td>Good</td><td>思い出せた。通常はこれ</td></tr>
+  <tr><td>Easy</td><td>すぐ出てきた。間隔を大きく伸ばします</td></tr>
+</table>
+<p>ボタンの下の数字（<code>10m</code>、<code>5d</code> など）は、それを選んだときに次に出題される時期です。</p>
+
+<h3>進み具合を見る</h3>
+<p>統計タブに、今日の進み具合、続けた日数、過去 14 日間の復習数、定着率、覚えきったカードの割合、これから 30 日間の予定が出ます。</p>
+
+<h2>よくある質問</h2>
+
+<h3>別の端末と同期できますか</h3>
+<p><strong>このバージョンでは同期しません。</strong> 作ったカードと学習の記録は、お使いの端末の中だけに保存されます。</p>
+<p>端末をまたいで使えるようにする機能は開発中ですが、データが二重に増えないことを十分に確かめてからお出しします。</p>
+
+<h3>機種変更するときは</h3>
+<p>デッキごとに書き出しておいてください。デッキを開いて右上のメニューから「デッキを書き出す」を選ぶと TSV ファイルができます。新しい端末で、それを読み込んでください。</p>
+<p>ただし <strong>書き出せるのはカードの内容だけで、学習の記録（いつ復習したか、次はいつか）は引き継がれません。</strong> 読み込んだカードは新規カードとして始まります。</p>
+
+<h3>Anki のデッキを読み込めますか</h3>
+<p>読み込めます。Anki で書き出した <code>.apkg</code> ファイルを、デッキを開いて右上のメニュー →「読み込む」から選んでください。</p>
+<p>Anki 2.1.50 以降の新しい形式（zstd 圧縮）にも対応しています。</p>
+<p>取り込むのは<strong>カードの表・裏・タグ</strong>です。学習の進み具合、画像や音声、カードテンプレートの書式は取り込みません。</p>
+
+<h3>表計算ソフトから取り込めますか</h3>
+<p>タブ区切りのテキスト（TSV）で読み込めます。1 行が 1 件で、タブで区切った順に次の意味になります。</p>
+<pre><code>表	裏	ヒント	タグ</code></pre>
+<p>3 列目以降は省略できます。タグは空白かカンマで区切って複数書けます。</p>
+<p><code>#</code> で始まる行はコメントとして無視されます。ただし <code>#deck</code> だけは特別で、デッキ名として使われます。</p>
+<pre><code>#deck	英単語
+#front	back	hint	tags
+apple	りんご	果物	食べ物 名詞
+run	走る		動詞</code></pre>
+<p>表か裏が空の行は飛ばされ、読み込み後に「何行飛ばしたか」が表示されます。</p>
+
+<h3>SM-2 と FSRS はどちらを選べばいいですか</h3>
+<p>迷うようでしたら <strong>SM-2</strong> のままで構いません。Anki で長く使われてきた方式です。</p>
+<p>FSRS-5 は、カードごとに「記憶の安定度」と「難しさ」を持たせ、思い出せる確率が目標まで下がる日を次の出題日にします。同じ定着率なら復習の回数を減らせるとされています。</p>
+<p>統計タブの右上から、いつでも切り替えられます。<strong>切り替えてもカードや学習の記録は消えません。</strong></p>
+
+<h3>FSRS のパラメータを自分に合わせられますか</h3>
+<p>統計タブの右上 →「FSRS パラメータを最適化」で、ご自身の学習記録から調整します。</p>
+<p>記録が少ないうちは実行できません。その場合は「あと何件必要か」が表示されます。「FSRS を既定値に戻す」でいつでも戻せます。</p>
+
+<h3>1 日の枚数を変えたい</h3>
+<p>統計タブの右上から「1 日の目標枚数」を変えられます。</p>
+
+<h3>特定のカードを一時的に止めたい</h3>
+<p>学習中に右上のメニューから選べます。</p>
+<ul>
+  <li><strong>一時停止</strong> — 解除するまで出題されません</li>
+  <li><strong>埋没</strong> — 明日まで出題を見送ります</li>
+</ul>
+<p>どちらもデッキ詳細のカード一覧から解除できます。</p>
+
+<h3>全部消してやり直したい</h3>
+<p>デッキ一覧の右上のメニューから「全データを削除」を選びます。<strong>元に戻せません。</strong> 残しておきたいデッキは先に書き出してください。</p>
+
+<h3>広告や課金はありますか</h3>
+<p>ありません。アカウント登録も不要です。</p>
+
+<h3>データは外部に送られますか</h3>
+<p>送られません。このバージョンは通信を一切行いません。詳しくは<a href="privacy.html">プライバシーポリシー</a>をご覧ください。</p>
+
+<h2>対応環境</h2>
+<ul>
+  <li>iOS 18.0 以降</li>
+  <li>iPhone / iPad</li>
+</ul>
+
+<footer>
+  FlashCards ・ <a href="privacy.html">プライバシーポリシー</a>
+</footer>
+
+</body>
+</html>
